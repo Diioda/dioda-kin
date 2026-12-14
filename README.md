@@ -1,7 +1,7 @@
 <div align="center">
 
 <br><br><br><br>
-<img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/48d569f1-fc4c-4664-944c-5b6fce39fb03" /> ⋮ ､､ “ I wonder what a hug feelz like in general ! “
+<img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/48d569f1-fc4c-4664-944c-5b6fce39fb03" /> ⋮ ､､ “ I've alwayz wondered what a hug feelz like in general ! “
 
 <br><br><br><br>
 <img width="350" height="350" alt="image" src="https://github.com/user-attachments/assets/c2df8b1b-0c41-4283-acde-f455c05dfdcf" />
